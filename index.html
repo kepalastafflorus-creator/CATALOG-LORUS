@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#b5121b">
+  <meta name="description" content="Katalog produk LORUS - handphone, aksesoris, dan sparepart.">
+  <title>Katalog Produk | LORUS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#" aria-label="LORUS Beranda">
+        <span class="brand-mark">L</span><span>LORUS</span>
+      </a>
+      <a class="header-wa" id="headerWhatsApp" href="#" target="_blank" rel="noopener">Hubungi Kami <span>↗</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">SMARTPHONE • ACCESSORIES • SPAREPART</p>
+        <h1>Temukan produk<br><span>favorit Anda.</span></h1>
+        <p class="hero-desc">Jelajahi koleksi produk LORUS. Cari produk, cek harga dan ketersediaan, lalu pesan langsung melalui WhatsApp.</p>
+        <a class="hero-cta" href="#katalog">Jelajahi Katalog <span>↓</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-circle"></div>
+        <div class="art-phone"><div class="phone-screen"><span class="phone-camera"></span><b>LORUS</b><small>TECHNOLOGY</small></div></div>
+        <div class="art-tag">YOUR<br>TECH<br>STORE</div>
+      </div>
+    </section>
+
+    <section class="catalog-section" id="katalog">
+      <div class="section-heading">
+        <div><p class="eyebrow red">PILIHAN UNTUK ANDA</p><h2>Katalog Produk</h2></div>
+        <p class="product-count" id="productCount">Memuat produk...</p>
+      </div>
+
+      <div class="toolbar">
+        <label class="search-box"><span aria-hidden="true">⌕</span><input id="searchInput" type="search" placeholder="Cari nama atau kode produk..." autocomplete="off"></label>
+        <select id="categoryFilter" aria-label="Filter kategori"><option value="">Semua kategori</option></select>
+        <select id="brandFilter" aria-label="Filter merek"><option value="">Semua merek</option></select>
+        <select id="stockFilter" aria-label="Filter stok">
+          <option value="">Semua status stok</option><option value="available">Stok tersedia</option><option value="empty">Stok habis</option>
+        </select>
+      </div>
+
+      <div id="statusMessage" class="status-message" role="status">Menghubungkan ke katalog LORUS...</div>
+      <div id="productsGrid" class="products-grid"></div>
+      <div id="emptyState" class="empty-state" hidden>
+        <div class="empty-icon">⌕</div><h3>Produk tidak ditemukan</h3><p>Coba ubah kata kunci atau filter pencarian Anda.</p>
+        <button id="resetFilters" class="outline-button">Reset filter</button>
+      </div>
+    </section>
+
+    <section class="contact-strip">
+      <div><p class="eyebrow">BUTUH BANTUAN?</p><h2>Belum menemukan yang dicari?</h2><p>Tim LORUS siap membantu Anda menemukan produk yang tepat.</p></div>
+      <a class="primary-button" id="bottomWhatsApp" href="#" target="_blank" rel="noopener">Chat WhatsApp <span>↗</span></a>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">L</span><span>LORUS</span></a><p>© <span id="year"></span> LORUS. Katalog produk.</p></footer>
+
+  <dialog id="productDialog" class="product-dialog">
+    <button class="dialog-close" id="closeDialog" aria-label="Tutup detail">×</button>
+    <div id="dialogContent"></div>
+  </dialog>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
