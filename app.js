@@ -10,7 +10,7 @@
   });
 
   const apiReady = cfg.API_URL &&
-    !cfg.API_URL.includes("TEMPEL_URL") &&
+    !cfg.API_URL.includes("https://script.google.com/macros/s/AKfycbyw-rYxhU-VXFuxGqfGLK1MDvlmhs898zb37965j6U7XcKRSezJwrYeJqVG3tosV3Qh/exec") &&
     /^https:\/\/script\.google\.com\//.test(cfg.API_URL);
 
   function safeText(value) {
